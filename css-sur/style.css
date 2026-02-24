@@ -1,0 +1,145 @@
+/* CSS Document */
+
+body {
+	margin:0px;
+	padding:0px;
+	background:#EFEBDF;
+	}
+	
+	
+	.logo{
+	  padding:0px  0px 30px 30px; 
+	}
+	
+	.organization_title{
+	 font-family:Georgia, "Times New Roman", Times, serif;
+	 font-size:20px;
+	 font-weight:normal;
+	 color:#333333;
+	 text-decoration:none;
+	 padding:15px  0px 0px 0px;
+	}
+   
+    .Add_title{
+	 font-family:Arial, Helvetica, sans-serif;
+	 font-size:20px;
+	 font-weight:normal;
+	 color:#333333;
+	 text-decoration:none;
+	 padding:15px  0px 10px 40px;
+	}
+	
+	.add_comp_name{
+	 font-family:Arial, Helvetica, sans-serif;
+	 font-size:13px;
+	 font-weight:normal;
+	 color:#333333;
+	 text-decoration:none;
+	 padding:3px  0px 3px 40px;
+	}
+	.add_comp_name1{
+	 font-family:Arial, Helvetica, sans-serif;
+	 font-size:13px;
+	 font-weight:normal;
+	 color:#333333;
+	 text-decoration:none;
+	 padding:5px  0px 5px 8px;
+	}
+	
+	.input_area{
+	 font:Arial, Helvetica, sans-serif;
+	 font-size:15px;
+	 color:#000;
+	 font-weight:normal;
+	 text-decoration:none;
+	 padding:3px 5px 3px 5px;
+	}
+    
+	.text_area_bg{
+	 background:#F7F7F7;
+	 color:#000;
+	}
+
+
+    .alterClass1{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 0px 0px 0px;
+
+}
+
+.alterClass2{
+     font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 0px 0px 0px;
+
+}  
+
+.mouseOver{
+    background-color:#E1FED6;
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	font-weight:normal;
+	color:#000;
+	padding:0px;
+
+}
+
+a.footer-link
+    {
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:15px;
+	font-weight:bold;
+	text-decoration:none;
+	color:#000000;
+    }
+	
+a.invoice_page{
+    font-family:Bookman Old Style;
+	font-size:25px;
+	font-weight:normal;
+	text-decoration:underline;
+	color:#0000FF;
+}	
+
+.studentlist_box_title{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	font-weight:normal;
+	color:#000;
+	padding:0px;
+             }  
+			 
+.result_title_text{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:15px;
+	font-weight:normal;
+	text-decoration:none;
+	color:#000000;
+	padding:0px 0px 10px 30px;
+    }			 
+
+  a.get_markshet
+    {
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:15px;
+	font-weight:normal;
+	text-decoration:none;
+	color:#000000;
+    }
+	
+	a.get_markshet:hover
+    {
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:15px;
+	font-weight:normal;
+	text-decoration:underline;
+	color:#000000;
+    }
+	
+	
+

@@ -1,0 +1,97 @@
+:root{
+            --bg:#f5f8ff;
+            --card:#ffffff;
+            --text:#1f2d3d;
+            --muted:#6b7c93;
+            --brand:#1abc9c;
+            --head:#2c3e50;
+            --head2:#34495e;
+            --border:#e6ecf5;
+        }
+        *{box-sizing:border-box}
+        body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--text);}
+        .navbar { background:var(--head); padding:10px; display:flex; gap:8px; align-items:center; }
+        .navbar a{ color:#fff; background:var(--head2); text-decoration:none; padding:8px 14px; border-radius:8px; font-size:14px; }
+        .navbar a:hover{ background:var(--brand); }
+        .wrap { padding:16px; }
+        .panel { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; box-shadow:0 6px 14px rgba(0,0,0,.04);}
+        h2 { margin:0 0 8px }
+        form label{ font-size:12px; color:var(--muted) }
+        .row{ display:flex; gap:12px; align-items:end; flex-wrap:wrap }
+        input[type=text]{ padding:10px 12px; border:1px solid var(--border); border-radius:8px; outline:none; min-width:160px; }
+        button { background:var(--brand); color:#fff; border:0; padding:10px 16px; border-radius:10px; cursor:pointer; }
+        button:hover{ opacity:.9; }
+        .error{ color:#b00020; font-weight:bold; margin-top:8px}
+        .tbl-wrap{ overflow:auto; margin-top:16px; border:1px solid var(--border); border-radius:12px; background:#fff;}
+        table{ width:100%; border-collapse:collapse; min-width:1200px; }
+        th, td{ border:1px solid var(--border); padding:8px 10px; text-align:center; }
+        thead tr:first-child th{
+            background:var(--head); color:#fff; font-weight:bold; font-size:13px;
+        }
+        thead tr:nth-child(2) th{
+            background:var(--head2); color:#fff; font-size:12px;
+        }
+        tbody td:first-child{ font-weight:bold; }
+        .name, .guardian{ text-align:left }
+        .chip{ display:inline-block; background:#eef7f5; color:#0b7d6b; padding:2px 8px; border-radius:999px; font-size:12px }
+        .in{ width:84px; padding:6px 8px; border:1px solid var(--border); border-radius:8px; text-align:center; }
+        .in[disabled]{ background:#f9fafc; color:red; cursor:not-allowed; }
+        .total-cell{ font-weight:bold }
+        .badge{ padding:2px 8px; border-radius:999px; color:#fff; font-size:12px; }
+        .first { background:#2ecc71; }
+        .second{ background:#f1c40f; color:#2c3e50; }
+        .third { background:#e67e22; }
+        .failed {
+    background: #e74c3c; /* red */
+    color: #fff;
+}
+        .dist  { background:#8e44ad; }
+        .save-flag{ font-size:12px; color:#666; }
+        .toolbar { display:flex; justify-content:space-between; align-items:center; margin-top:8px; }
+        .right small{ color:#65748b }
+        .sticky-header thead th{ position:sticky; top:0; z-index:5 }
+
+
+
+        /* Additional styles for editable fields */
+        .editable {
+            cursor: pointer;
+            position: relative;
+        }
+        .editable:hover {
+            background-color: #f0f7ff;
+            outline: 2px solid #1abc9c;
+            border-radius: 4px;
+        }
+        .editable-input {
+            width: 100%;
+            padding: 4px;
+            border: 1px solid #1abc9c;
+            border-radius: 4px;
+            font-size: inherit;
+            font-family: inherit;
+        }
+        .editable-select {
+            width: 100%;
+            padding: 4px;
+            border: 1px solid #1abc9c;
+            border-radius: 4px;
+            font-size: inherit;
+            font-family: inherit;
+        }
+        .save-info-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            margin-top: 4px;
+        }
+        .save-info-btn:hover {
+            background: #2980b9;
+        }
+        .editable-container {
+            position: relative;
+        }

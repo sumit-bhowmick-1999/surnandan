@@ -1,0 +1,414 @@
+/* CSS Document */
+	
+    .alterClass1
+	           {
+    font-family:"Bookman Old Style";
+	font-size:13px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 0px 0px 0px;
+                }
+				
+				
+
+.alterClass2{
+    font-family:"Bookman Old Style";
+	font-size:13px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 0px 0px 0px;
+             }  
+			 
+			 
+
+.table_border{
+ border:1px solid #000000;
+}
+
+.left_box_list{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:10px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 0px 0px 5px;
+             }  
+			 
+.left_box_list12{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:13px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 5px 0px 5px;
+             }
+			 
+			 
+.studentlist_box_title{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	font-weight:normal;
+	color:#000;
+	padding:0px;
+             }  
+			 			 
+
+ .login_text_deco{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	font-weight:normal;
+	color:#000;
+	padding:0px;
+             }  
+			 
+ .textbox{
+	width:200px;
+	height:22px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	color:#000;
+	padding:0px;
+  
+ }		
+ 
+ .wrong_text{
+    font-family:Arial, Helvetica, sans-serif;
+	font-size:13px;
+	font-weight:normal;
+	color:#FF0000;
+ }	 
+ 
+ .marksheet_border{
+  border:3px solid #000000;
+ }	
+ 
+ .marksheet_background{
+  background:url(../images/marksheet_bg.jpg) no-repeat;
+  background-attachment:scroll;
+  background-position:top;
+  height:244px;
+ }		 			   
+	
+ .marksheet_text_decoration {
+  font-family:"Times New Roman", Times, serif;
+  font-size:14px;
+  font-weight:normal;
+  color:#000;
+  padding:5px 0px 5px 10px;
+ }	
+ 
+ .marksheet_text_score {
+  font-family:"Times New Roman", Times, serif;
+  font-size:14px;
+  font-weight:normal;
+  color:#000;
+  padding:3px 4px 3px 4px;
+ }	
+ 
+ .marksheet_text_score12 {
+  font-family:"Times New Roman", Times, serif;
+  font-size:14px;
+  font-weight:normal;
+  color:#000;
+  padding:3px 4px 3px 4px;
+  line-height:20px;
+ }	
+	
+ .certificate_bg{
+	 background:url(../images/certificate.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:680px;
+	}
+	 .certificate_bg4{
+	 background:url(../images/certificate012.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:680px;
+	}
+	.certificate_bg1{
+	 background:url(../images/certificate0.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:680px;
+	}
+	
+	.certificate_bg5{
+	 background:url(../images/certificate01.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:680px;
+	}
+	
+  .certificate_header{
+	 background:url(../images/certificate_header.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:201px;
+	}
+	
+  .certificate_header1{
+	 background:url(../images/certificate_header1.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:201px;
+	}
+	.certificate_header3{
+	 background:url(../images/certificate_header11.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:201px;
+	}
+	
+	.serial_no{
+  font-family:"Bookman Old Style";
+  font-size:16px;
+  font-weight:normal;
+  color:#000;
+  padding:3px 4px 3px 100px;
+	 
+	}
+	
+	.roll_no{
+  font-family:"Bookman Old Style";
+  font-size:16px;
+  font-weight:normal;
+  color:#000;
+  padding:3px 4px 3px 230px;
+	     }
+	
+	
+		.diploma_no{
+        font-family:"Bookman Old Style";
+        font-size:21px;
+        font-weight:normal;
+        color:#000;
+        padding:3px 0px 3px 0px;
+	     }
+		 
+		 .year_border{
+		  border:1px solid #333333;
+		 }
+	
+			 
+      .class_year{
+      font-family:"Bookman Old Style";
+      font-size:21px;
+      font-weight:normal;
+      color:#000;
+      padding:3px 0px 3px 0px;
+	     }
+		 
+      .certificate_content_table{
+      padding:0px 0px 0px 110px;
+	     }
+	 .line_text_bg{
+	  background:url(../images/line_bg.jpg) repeat-x;
+	  background-position:top;
+	  background-attachment:scroll;
+	 }	
+	 
+	
+		 
+      .certificate_content{
+      font-family:Abbeyline;
+      font-size:13px;
+      font-weight:normal;
+      color:#000;
+      padding:0px 0px 0px 110px;
+	     }
+	 .certificate_content11{
+      font-family:Abbeyline;
+      font-size:13px;
+      font-weight: bold;
+      color: #400000;
+      padding:0px 0px 0px 110px;
+	     }
+	
+	 .certificate_content110{
+      font-family:Abbeyline;
+      font-size:13px;
+      font-weight:bold;
+      color: #000066;
+      padding:0px 0px 0px 110px;
+	     }
+	.certificate_content23{
+	font-family:Abbeyline;
+	font-size:13px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 0px 0px 10px;
+	}	 
+	.certificate_content29{
+	font-family:Abbeyline;
+	font-size:13px;
+	font-weight:bold;
+	color: #400000;
+	padding:0px 0px 0px 10px;
+	}	 
+		 
+		 
+    .certificate_content234{
+	font-family:Abbeyline;
+	font-size:13px;
+	font-weight:normal;
+	color:#000;
+	padding:0px 0px 0px 0px;
+	}	 
+		 
+		 
+		 
+		 
+	  .certificate_sign{
+      font-family:"Bookman Old Style";
+      font-size:14px;
+      font-weight:normal;
+      color:#000;
+      padding:3px 86px 3px 0px;
+	     }
+		 
+		   .certificate_footer1{
+      font-family:"Bookman Old Style";
+      font-size:16px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 0px;
+	     }
+		 
+		  .certificate_footer2{
+      font-family:"Bookman Old Style";
+      font-size:16px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 0px;
+	     }
+		 
+		  .certificate_footer3{
+      font-family:"Bookman Old Style";
+      font-size:16px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 30px;
+	     }
+		 
+		  .certificate_footer4{
+      font-family:"Bookman Old Style";
+      font-size:16px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 13px;
+	     }
+		 
+		 .diploma_no1{
+        font-family:"Bookman Old Style";
+        font-size:21px;
+        font-weight:normal;
+        color:#000;
+        padding:0px 0px 0px 0px;
+	     }
+	
+	
+	.diploma_no24{
+        font-family:"Bookman Old Style";
+        font-size:18px;
+        font-weight:normal;
+        color: #660000;
+        padding:0px 0px 0px 0px;
+	     }
+		 
+   .certificate_content1{
+      font-family:"Bookman Old Style";
+      font-size:17px;
+      font-weight:normal;
+      color:#000;
+      padding:0px 0px 0px 110px;
+	     }	
+		 
+  .symbol{
+      padding:0px 0px 0px 100px;
+  }	
+  
+  .certificate_bg2{
+     background:url(../images/certificate2.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:top;
+	 height:800px;
+  }	 
+  
+   .certificate_header2{
+     background:url(../images/certificate_header2.jpg) no-repeat;
+	 background-attachment:scroll;
+	 background-position:center;
+	 height:210px;
+  }	 
+  
+  
+  .certificate_content3{
+      font-family:Abbeyline;
+      font-size:14px;
+      font-weight:normal;
+      color:#000;
+      padding:0px 0px 6px 60px;
+	     }	
+		 
+		 
+  .certificate_content34{
+      font-family:Abbeyline;
+      font-size:14px;
+      font-weight:normal;
+      color:#000;
+      padding:0px 0px 0px 0px;
+	     }			 
+		 
+  .line_text_bg2{
+	  background:url(../images/line_bg.jpg) repeat-x;
+	  background-position:top;
+	  background-attachment:scroll;
+	  padding:0px 0px 0px 0px;
+	 }		 
+		 
+		 
+		  
+		 
+ .symbol2{
+  padding:0px 0px 20px 60px;
+       }	
+	   
+   .certificate_12{
+      font-family:"Bookman Old Style";
+      font-size:12px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 0px;
+	     }	 
+		 
+  .certificate_123{
+      font-family:"Bookman Old Style";
+      font-size:12px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 0px;
+	     }	 
+		 
+  .certificate_124{
+      font-family:"Bookman Old Style";
+      font-size:12px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 0px;
+	     }	 
+		 
+  .certificate_125{
+      font-family:"Bookman Old Style";
+      font-size:12px;
+      font-weight:bold;
+      color:#000;
+      padding:0px 0px 0px 0px;
+	     }	 		 		 		   	 
+		 
+   .certificate_sign2{
+      font-family:"Bookman Old Style";
+      font-size:13px;
+      font-weight:normal;
+      color:#000;
+      padding:3px 55px 3px 0px;
+	     }		 
